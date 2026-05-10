@@ -5,7 +5,6 @@ Eldorado Auto-Lister desktop app (Electron + Python bridge).
 ## Descargar la ultima version
 
 - **Instalador:** https://github.com/Shendark/shen-autolister/releases/latest/download/Shen-Autolister-Setup.exe
-- **Portable:** https://github.com/Shendark/shen-autolister/releases/latest/download/Shen-Autolister-Portable.exe
 
 No hace falta instalar Python ni Node, la app trae todo adentro.
 
